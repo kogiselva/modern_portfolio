@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/modern_portfolio/static/css/main.65c1ed96.css",
+    "main.js": "/modern_portfolio/static/js/main.33a12db4.js",
+    "index.html": "/modern_portfolio/index.html",
+    "main.65c1ed96.css.map": "/modern_portfolio/static/css/main.65c1ed96.css.map",
+    "main.33a12db4.js.map": "/modern_portfolio/static/js/main.33a12db4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.65c1ed96.css",
+    "static/js/main.33a12db4.js"
+  ]
+}
